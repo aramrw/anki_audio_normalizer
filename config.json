@@ -1,0 +1,22 @@
+{
+  "target_lufs": -16.0,
+  "true_peak_dbtp": -1.5,
+  "lra": 11.0,
+  "skip_tolerance_lu": 0.5,
+  "deess_enabled": true,
+  "deess_intensity": 0.4,
+  "deess_max": 0.5,
+  "deess_freq": 0.5,
+  "trim_silence_enabled": true,
+  "trim_silence_threshold_db": -38.0,
+  "trim_silence_pad_start_sec": 0.05,
+  "trim_silence_pad_end_sec": 0.08,
+  "trim_silence_min_duration_sec": 0.02,
+  "auto_normalize_on_add": true,
+  "tag_notes": true,
+  "tag_name": "audio_normalized",
+  "keep_backups": true,
+  "max_workers": 6,
+  "ffmpeg_path": "",
+  "ffprobe_path": ""
+}
